@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Toyota Camry",
+    "description": "A reliable and fuel-efficient sedan perfect for daily commuting",
+    "imagePath": "/images/toyota-camry.jpg",
+    "variants": [
+      {
+        "info": "Base Model - 2.5L 4-Cylinder",
+        "price": 25000
+      },
+      {
+        "info": "XLE - Premium Features",
+        "price": 30000
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Honda Civic",
+    "description": "Compact car with excellent safety ratings and modern technology",
+    "imagePath": "/images/honda-civic.jpg",
+    "variants": [
+      {
+        "info": "LX - Standard Features",
+        "price": 22000
+      },
+      {
+        "info": "Sport - Enhanced Performance",
+        "price": 26000
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "BMW X5",
+    "description": "Luxury SUV with premium interior and advanced driving features",
+    "imagePath": "/images/bmw-x5.jpg",
+    "variants": [
+      {
+        "info": "xDrive40i - Standard Luxury",
+        "Price": 60000
+      },
+      {
+        "info": "M50i - High Performance",
+        "price": 85000
+      }
+    ]
+  }
+]

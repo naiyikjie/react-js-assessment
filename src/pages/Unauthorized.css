@@ -1,0 +1,76 @@
+.unauthorized-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  padding: 2rem;
+}
+
+.unauthorized-content {
+  text-align: center;
+  max-width: 500px;
+  background: white;
+  padding: 3rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.unauthorized-title {
+  font-size: 6rem;
+  font-weight: bold;
+  color: #ffc107;
+  margin: 0;
+  line-height: 1;
+}
+
+.unauthorized-subtitle {
+  font-size: 2rem;
+  color: #333;
+  margin: 1rem 0;
+}
+
+.unauthorized-message {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.unauthorized-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.unauthorized-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s;
+  display: inline-block;
+}
+
+.unauthorized-btn.primary {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.unauthorized-btn.primary:hover {
+  background-color: #357abd;
+}
+
+@media (max-width: 768px) {
+  .unauthorized-content {
+    padding: 2rem;
+  }
+  
+  .unauthorized-title {
+    font-size: 4rem;
+  }
+  
+  .unauthorized-subtitle {
+    font-size: 1.5rem;
+  }
+}

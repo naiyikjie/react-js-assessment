@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+# React JS Assessment
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is my React JS assessment project - a full-stack web application with authentication and product management.
 
-## Available Scripts
+## What I Built
 
-In the project directory, you can run:
+I created a complete web application with:
+- Login/logout system with JWT tokens
+- User profile page that fetches data from API
+- Products listing page with clickable product names
+- Individual product detail pages
+- Password change functionality
+- Proper error handling for 404s and invalid products
+- Responsive design that works on mobile
 
-### `npm start`
+## How to Run
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Using Docker (easiest way)
+```bash
+docker-compose up --build
+```
+Then go to http://localhost:3000
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Running locally
+Start the backend:
+```bash
+npm run server
+```
 
-### `npm test`
+Start the frontend (in another terminal):
+```bash
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Login Details
+- Username: admin
+- Password: admin12345
 
-### `npm run build`
+## Tech Stack
+- Frontend: React with React Router
+- Backend: Node.js with Express
+- Authentication: JWT tokens
+- Data: JSON files (no database needed)
+- Styling: Regular CSS
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Project Structure
+- `/src` - React frontend code
+- `/server` - Node.js backend API
+- `/server/data` - JSON files for users and products
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Features I Implemented
+- Authentication with protected routes
+- Auto-logout when token expires
+- Product listing with search-like table
+- Product detail pages with variants and pricing
+- Profile management
+- Change password functionality
+- Error pages for invalid routes/products
+- Docker containerization
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## API Endpoints
+- POST /api/auth/login - Login
+- POST /api/auth/logout - Logout
+- POST /api/profile - Get user profile
+- POST /api/auth/change-password - Change password
+- POST /api/products - List all products
+- POST /api/products/:id - Get specific product
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Notes
+- All data is stored in JSON files for simplicity
+- JWT tokens expire after 1 hour
+- Images are stored in /public/images
+- The app automatically redirects to login when tokens expire
